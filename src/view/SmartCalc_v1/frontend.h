@@ -39,5 +39,6 @@ class MainWindow : public QMainWindow {
   void clear();
   void open_windows();
   void on_pasxalka_clicked();
+  void on_pushButton_plot_clicked();
 };
 #endif  // MAINWINDOW_H

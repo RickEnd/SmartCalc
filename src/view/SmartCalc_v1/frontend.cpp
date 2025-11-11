@@ -217,3 +217,8 @@ void MainWindow::on_pasxalka_clicked() {
       "sqrt( cos( x * 1.5 ) ) * cos( 100 * x ) + sqrt( sqrt( x ^ 2 ) ) "
       "- 3.14 / 4 * ( 4 - x ^ 2 ) ^ 0.01");
 }
+
+void MainWindow::on_pushButton_plot_clicked()
+{
+
+}
